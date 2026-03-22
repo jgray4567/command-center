@@ -1,0 +1,52 @@
+{
+  "updatedAt": "2026-03-22 12:33 EDT",
+  "kpis": [
+    {
+      "label": "Outbound Total",
+      "value": "0"
+    },
+    {
+      "label": "Replies",
+      "value": "0"
+    },
+    {
+      "label": "Calls Booked",
+      "value": "0"
+    },
+    {
+      "label": "Open Deals",
+      "value": "0"
+    }
+  ],
+  "focus": [
+    "Publish Audit Trail Bot repo + v0.1.0 release",
+    "Send first 15 outreach messages",
+    "Book 3 demo calls"
+  ],
+  "projects": [
+    {
+      "name": "Audit Trail Bot",
+      "status": "On Track",
+      "next": "GitHub publish",
+      "owner": "Jon"
+    },
+    {
+      "name": "Polymarket Bandit",
+      "status": "Watch",
+      "next": "Adapter step 4",
+      "owner": "Jon"
+    },
+    {
+      "name": "Day Trader App",
+      "status": "On Track",
+      "next": "Broker adapter swap",
+      "owner": "Jon"
+    }
+  ],
+  "pipeline": [
+    "Lead file: lead-tracker-template.csv",
+    "Won deals: 0",
+    "Won value (PilotValue): $0",
+    "Next actions due today: update from tracker"
+  ]
+}

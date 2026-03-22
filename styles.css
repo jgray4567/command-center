@@ -1,0 +1,82 @@
+:root {
+  --bg: #0b1220;
+  --card: #121b2f;
+  --text: #e7eefc;
+  --muted: #9fb0d3;
+  --accent: #5ea2ff;
+  --ok: #2dd4bf;
+  --warn: #f59e0b;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", Inter, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  padding: env(safe-area-inset-top) 12px calc(72px + env(safe-area-inset-bottom));
+}
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(11,18,32,.9);
+  backdrop-filter: blur(8px);
+  padding: 10px 4px;
+}
+h1 { font-size: 22px; margin: 0; }
+#updated { margin: 2px 0 0; color: var(--muted); font-size: 12px; }
+.btn {
+  border: 0;
+  border-radius: 12px;
+  padding: 12px 14px;
+  background: var(--accent);
+  color: white;
+  font-weight: 600;
+  font-size: 15px;
+}
+.grid { display: grid; gap: 10px; }
+.kpis { grid-template-columns: repeat(2, minmax(0,1fr)); margin: 8px 0 12px; }
+.card {
+  background: var(--card);
+  border-radius: 14px;
+  padding: 14px;
+}
+.card .label { color: var(--muted); font-size: 12px; }
+.card .value { font-size: 28px; font-weight: 700; margin-top: 4px; }
+.panel {
+  background: var(--card);
+  border-radius: 14px;
+  padding: 14px;
+  margin-bottom: 12px;
+}
+.panel h2 { margin: 0 0 10px; font-size: 17px; }
+.list { margin: 0; padding-left: 18px; }
+.list li { margin-bottom: 8px; line-height: 1.35; }
+.projects { display: grid; gap: 10px; }
+.project { background: #0f172a; border-radius: 12px; padding: 12px; }
+.project .name { font-weight: 650; }
+.project .meta { color: var(--muted); font-size: 13px; margin-top: 4px; }
+.badge { display:inline-block; padding:4px 8px; border-radius:999px; font-size:12px; }
+.badge.ok { background: rgba(45,212,191,.15); color: var(--ok); }
+.badge.warn { background: rgba(245,158,11,.15); color: var(--warn); }
+.bottom-nav {
+  position: fixed;
+  left: 12px;
+  right: 12px;
+  bottom: calc(12px + env(safe-area-inset-bottom));
+  background: #0f172a;
+  border-radius: 14px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  overflow: hidden;
+}
+.bottom-nav a {
+  text-align: center;
+  text-decoration: none;
+  color: var(--text);
+  padding: 14px 8px;
+  font-weight: 600;
+}

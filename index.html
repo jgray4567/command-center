@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#0b1220" />
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="icon" href="./icon.svg" type="image/svg+xml" />
+  <title>Command Center</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <h1>Command Center</h1>
+      <p id="updated">Loading…</p>
+    </div>
+    <button id="refreshBtn" class="btn">Refresh</button>
+  </header>
+
+  <main>
+    <section class="grid kpis" id="kpis"></section>
+
+    <section class="panel">
+      <h2>Today Focus</h2>
+      <ul id="focusList" class="list"></ul>
+    </section>
+
+    <section class="panel">
+      <h2>Projects</h2>
+      <div id="projects" class="projects"></div>
+    </section>
+
+    <section class="panel">
+      <h2>Pipeline</h2>
+      <ul id="pipeline" class="list"></ul>
+    </section>
+  </main>
+
+  <nav class="bottom-nav">
+    <a href="#" onclick="scrollTo(0,0)">Top</a>
+    <a href="#projects">Projects</a>
+    <a href="#pipeline">Pipeline</a>
+  </nav>
+
+  <script src="app.js"></script>
+  <script>
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => navigator.serviceWorker.register('./service-worker.js').catch(() => {}));
+    }
+  </script>
+</body>
+</html>
